@@ -55,7 +55,7 @@ calculate_statistics <- function(stock_data, n = 20) {
         Mode = mode_price,
         Median = median(prices),
         Standard_Deviation = sd(prices),
-        Moving_Average = tail(na.omit(moving_average), 1)
+        Moving_Average = as.numeric(tail(na.omit(moving_average), 1))
       )
    )
   }
